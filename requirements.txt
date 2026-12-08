@@ -1,0 +1,8 @@
+numpy
+pandas
+datasets           # Hugging Face load_dataset for the three tables
+pyarrow            # local parquet cache
+scikit-learn>=1.2  # HistGradientBoostingClassifier with class_weight
+matplotlib
+torch              # PyTorch text+tabular model
+sentence-transformers  # optional: sentence embeddings (falls back to TF-IDF + SVD if missing)
